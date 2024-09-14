@@ -4,6 +4,10 @@ This is a package for people to practice importing a package and using its featu
 The project only has two basic parts and will likely not be added to any time soon.
 The code is not all written to be optimal, this is a basic teaching tool for beginners.
 
+While not necessary, it is wise to install ben-future-value in to a python virtual environment. If you are unfamiliar with working in virtual environments [here](https://realpython.com/python-virtual-environments-a-primer/) is a good introduction.
+
+It is also assumed you know how to run a python program. If you do not, [here](https://pythonbasics.org/execute-python-scripts/) is another introduction.
+
 ## Part One Future_Value
 Future_Value is an object that calculates the value of some investment with compounded interest with periodic deposits. It can be used as a tool to develop your own code or you can use it as is with its minimal features.
 
