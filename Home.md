@@ -12,3 +12,5 @@ For more information on Future_Value please look at its [Documentation](https://
 
 ## Part Two Debt_Payoff
 Debt_Payoff is an object used to calculate an estimate as to how long it will take to pay off a debt with interest given an amount paid per period.
+
+For more information on Debt_Payoff please look at its [Documentation](https://github.com/Ben-Payton/ben_future_value/wiki/Debt_Payoff-Documentation)
